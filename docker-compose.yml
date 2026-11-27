@@ -1,0 +1,21 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: scp_postgis
+    environment:
+      POSTGRES_USER: scp
+      POSTGRES_PASSWORD: scp
+      POSTGRES_DB: coordinacion_policial
+    ports:
+      - "5432:5432"
+    volumes:
+      - scp_pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scp -d coordinacion_policial"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  scp_pgdata:
