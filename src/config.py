@@ -9,9 +9,9 @@ from pathlib import Path
 RAIZ_REPO = Path(__file__).resolve().parents[1]
 DIR_ARTEFACTOS = RAIZ_REPO / "artefactos"
 
-# Bounding box aproximado del área urbana de Villahermosa, Tabasco
+# Bounding box aproximado del área urbana de Villahermosa, Tabasco (incluye zona Parrilla II / UTTAB)
 BBOX_VILLAHERMOSA: dict[str, float] = {
-    "lat_min": 17.92,
+    "lat_min": 17.87,
     "lat_max": 18.07,
     "lon_min": -93.00,
     "lon_max": -92.85,
@@ -34,6 +34,7 @@ ZONAS_NOMBRADAS: dict[str, tuple[float, float]] = {
     "gaviotas": (18.005, -92.955),
     "carrera_torres": (17.970, -92.960),
     "plaza_de_armas": (17.9895, -92.9365),
+    "ut_tabasco": (17.88406, -92.92588),
 }
 
 # Geomasking: anillo de desplazamiento en metros
