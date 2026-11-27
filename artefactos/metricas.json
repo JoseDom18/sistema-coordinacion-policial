@@ -1,0 +1,18 @@
+{
+  "pai": 2.522871794871795,
+  "pei": 0.7296511627906977,
+  "moran_i": 1.1117172173876213,
+  "moran_p": 0.01,
+  "importancias": {
+    "luminarias": 0.3896903875562433,
+    "paraderos": 0.27323152800704453,
+    "comercios_nocturnos": 0.3370780844367121
+  },
+  "entrenado_en": "2026-11-27T20:42:25.088215+00:00",
+  "semilla": 42,
+  "cnn_meta": {
+    "loss_final": 0.0022825701162219048,
+    "n_muestras": 1960
+  },
+  "xgb_backend": "xgboost"
+}
